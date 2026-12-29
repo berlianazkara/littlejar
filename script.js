@@ -1,4 +1,7 @@
 
+const SUPABASE_URL = "sxdmssmrbvxsosujjhjl";
+const SUPABASE_KEY = "sb_publishable_3bVEW0THYeXhEA82pnSurQ_irWvfbNB";
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 const starField = document.getElementById("starField");
 const starCount = document.getElementById("starCount");
 const sendDialog = document.getElementById("sendDialog");
